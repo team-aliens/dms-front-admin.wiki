@@ -1,3 +1,4 @@
-[코드 컨벤션](https://github.com/team-aliens/dms-front-admin/wiki/Code-Convention)
+개발자 깃허브
 
-[커밋 규칙](https://github.com/team-aliens/dms-front-admin/wiki/Commit-Rule)
+1기 개발자 - 
+[조상현](https://github.com/SHCho5921) | [강석현](https://github.com/paperdeer) | [전영준](https://github.com/potatovllage)
