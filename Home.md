@@ -4,4 +4,4 @@ dms-front-admin 개발 문서에 오신 걸 환영합니다.
 
 [커밋 규칙](https://github.com/team-aliens/dms-front-admin/wiki/Commit-Rule)
 
-[기술](https://github.com/team-aliens/dms-front-admin/wiki/Technology)
+[사용 기술](https://github.com/team-aliens/dms-front-admin/wiki/Technology)
