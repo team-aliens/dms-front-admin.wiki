@@ -1,3 +1,4 @@
+# Commit Rule
 ```
 - feat: 새로운 기능의 추가
 - fix: 버그 수정
@@ -7,3 +8,11 @@
 - test: 테스트 코트, 리펙토링 테스트 코드 추가
 - chore: 빌드 업무 수정, 패키지 매니저 수정(ex .gitignore 수정 같은 경우)
 ```
+
+# Git Flow
+<div align="center">
+   <img width="700px" src="https://techblog.woowahan.com/wp-content/uploads/img/2017-10-30/git-flow_overall_graph.png"/>
+</div>
+
+# Branch Naming Rule
+
