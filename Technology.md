@@ -1,1 +1,4 @@
-ge
+React
+TypeScript
+ReduxToolkit
+React-Query
