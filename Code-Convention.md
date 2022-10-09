@@ -18,6 +18,12 @@
 }
 ```
 
+## export
+```
+값을 내보낼 때에는 export 사용합니다. 
+export default는 사용하지 않습니다.
+```
+
 ## Prettier
 ```json
 {
