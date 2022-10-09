@@ -33,16 +33,16 @@
 }
 ```
 
-## folder
+## Folder
 ```md
 폴더 이름은 camelCase로 작성합니다. 복수 취급합니다.
 ex) pages, components, hooks, utils
 ```
 
-## file
+## File
 ```md
 파일 이름은 PascalCase를 사용합니다. 용도에 따라 단수, 복수 취급합니다.
-ex) file.tsx, files.tsx
+ex) File.tsx, Files.tsx
 ```
 
 ## Styled component
@@ -59,7 +59,7 @@ interface InterfaceName
 ComponentName
 ```
 
-## function
+## Function
 ```typescript
 함수명은 camelCase를 사용합니다.
 ex) function functionName(){}
