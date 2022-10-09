@@ -44,7 +44,11 @@ ex) pages, components, hooks, utils
 파일 이름은 PascalCase를 사용합니다. 용도에 따라 단수, 복수 취급합니다.
 ex) File.tsx, Files.tsx
 ```
-
+## Variable
+```typescript
+변수명은 카멜 케이스로 작성합니다.
+ex) const variable:string = 'variableName'
+```
 ## Styled component
 ```typescript
 스타일 컴퍼넌트의 이름은 _(언더바) + PascalCase를 사용합니다.
