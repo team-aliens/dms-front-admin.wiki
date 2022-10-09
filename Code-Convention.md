@@ -41,29 +41,29 @@ export default는 사용하지 않습니다.
 
 ### Folder
 ```md
-폴더 이름은 **camelCase**로 작성합니다. **복수** 취급합니다.
+폴더 이름은 camelCase로 작성합니다. 복수 취급합니다.
 ex) pages, components, hooks, utils
 ```
 
 ### File
 ```md
-파일 이름은 **PascalCase**를 사용합니다. **용도**에 따라 **단수**, **복수** 취급합니다.
+파일 이름은 PascalCase를 사용합니다. 용도에 따라 단수, 복수 취급합니다.
 ex) File.tsx, Files.tsx
 ```
 ## Variable
 ```typescript
-변수명은 **CamelCase**로 작성합니다.
+변수명은 CamelCase로 작성합니다.
 ex) const variable:string = 'variableName'
 ```
 ### Styled component
 ```typescript
-스타일 컴퍼넌트의 이름은 **_(언더바) + PascalCase**를 사용합니다.
+스타일 컴퍼넌트의 이름은 _(언더바) + PascalCase를 사용합니다.
 ex) const _StyledComponent = styled.div``
 ```
 
 ### Type, Interface
 ```typescript
-Type과 Interface, Component의 이름은 **PascalCase**를 사용합니다.
+Type과 Interface, Component의 이름은 PascalCase를 사용합니다.
 ex) type TypeName
 interface InterfaceName
 ComponentName
@@ -71,6 +71,6 @@ ComponentName
 
 ### Function
 ```typescript
-함수명은 **camelCase**를 사용합니다. **arrow function**만을 사용합니다.
+함수명은 camelCase를 사용합니다. arrow function만을 사용합니다.
 ex) const functionName = () => {}
 ```
