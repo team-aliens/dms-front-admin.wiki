@@ -2,6 +2,6 @@
 
 <b>TypeScript</b>
 
-<b>ReduxToolkit</b>
+<b>Recoil</b>
 
 <b>React-Query</b>
