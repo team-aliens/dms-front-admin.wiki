@@ -1,6 +1,6 @@
 ```
-📦 
-.eslintrc.json
+📦 dsm-front-admin
+├─ .eslintrc.json
 ├─ .github
 │  ├─ CODEOWNERS
 │  ├─ ISSUE_TEMPLATE
@@ -9,14 +9,14 @@
 │  ├─ PULL_REQUEST_TEMPLATE.md
 │  └─ workflows
 │     └─ main.yml
-.gitignore
+├─ .gitignore
 ├─ .idea
-.gitignore
+│  ├─ .gitignore
 │  ├─ DMS-Front-Admin.iml
 │  ├─ inspectionProfiles
 │  │  └─ Project_Default.xml
 │  ├─ misc.xml
-modules.xml
+│  ├─ modules.xml
 │  └─ vcs.xml
 ├─ .prettierrc
 ├─ README.md
@@ -34,12 +34,12 @@ modules.xml
 ├─ package.json
 ├─ public
 │  ├─ favicon.ico
-index.html
-logo192.png
+│  ├─ index.html
+│  ├─ logo192.png
 │  ├─ logo512.png
 │  ├─ menifest.json
 │  └─ robots.txt
-src
+├─ src
 │  ├─ App.tsx
 │  ├─ components
 │  │  └─ .gitkeep
@@ -48,7 +48,6 @@ src
 │  ├─ index.tsx
 │  ├─ pages
 │  │  └─ .gitkeep
-│  ├─ router.tsx
 │  └─ utils
 │     ├─ .gitkeep
 │     └─ apis
