@@ -71,6 +71,6 @@ ComponentName
 
 ### Function
 ```typescript
-함수명은 camelCase를 사용합니다. arrow function만을 사용합니다.
+함수명은 camelCase를 사용합니다. JSX를 리턴하는 컴포넌트 제외 arrow function만을 사용합니다.
 ex) const functionName = () => {}
 ```
