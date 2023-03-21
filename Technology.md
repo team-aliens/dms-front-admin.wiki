@@ -1,7 +1,7 @@
-### 번들링
+## 번들링
 <b>webpack</b>
 
-### 개발
+## 개발
 <b>react</b>
 
 <b>typeScript</b>
@@ -14,13 +14,13 @@
 
 <b>husky</b>
 
-### 테스트
+## 테스트
 <b>Jest</b>
 
 <b>Cypress</b>
 
-### CI
+## CI
 github action
 
-### CD
+## CD
 cloud flare
